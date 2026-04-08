@@ -1,0 +1,8 @@
+[book]
+title = "Blast Zone Book"
+authors = ["tyler"]
+language = "en"
+
+[output.html]
+additional-css = ["static/css/custom.css"]
+additional-js = ["static/js/custom.js"]
