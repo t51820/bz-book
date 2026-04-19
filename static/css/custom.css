@@ -1,3 +1,38 @@
-.test {
-    background-color: blue;
+:root {
+    --type-padding: 1px 4px;
+    --type-border-radius: 2px;
+
+    --type-number-color: #c8ddfeff;
+    --type-number-background: #2a73e0ff;
+
+    --type-string-color: #fed1aaff;
+    --type-string-background: #d56a11ff;
+
+    --type-bool-color: #afecdaff;
+    --type-bool-background: #168967ff;
+}
+
+.type {
+    font-size: 13px;
+    align-items: center;
+    border-radius: var(--type-border-radius);
+    display: flex;
+    font-family: monospace;
+    justify-content: center;
+    padding: var(--type-padding);
+}
+
+.number {
+    background-color: var(--type-number-background);
+    color: var(--type-number-color);
+}
+
+.string {
+    background-color: var(--type-string-background);
+    color: var(--type-string-color);
+}
+
+.bool {
+    background-color: var(--type-bool-background);
+    color: var(--type-bool-color);
 }

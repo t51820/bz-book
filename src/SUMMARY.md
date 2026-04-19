@@ -2,7 +2,7 @@
 
 [Introduction](INTRODUCTION.md)
 
-# Map Making 
+# Map Making
 
 - [Introduction to map making](map-making/introduction/README.md)
   - [What is MapKit?](map-making/introduction/what-is-mapkit.md)
@@ -30,3 +30,4 @@
   - [Teams](map-making/rigging/teams.md)
   - [Custom props](map-making/rigging/custom-props.md)
 - [Tag reference](map-making/tag-reference/README.md)
+  {{#include map-making/tag-reference/GENERATED.md}}

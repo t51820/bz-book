@@ -7,6 +7,7 @@ put: build
     rsync -av public/* bzweb:/var/bz/html/
 
 serve:
+    open http://localhost:3000
     mdbook serve
 
 build:
