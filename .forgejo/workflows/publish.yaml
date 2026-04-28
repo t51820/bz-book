@@ -1,12 +1,15 @@
 name: Publish
 on:
   push:
+    branches:
+      - "mai*"
 jobs:
   publish:
     runs-on: codeberg-tiny
     steps:
       - uses: actions/checkout@v5
       - run: |
+          sudo apt-get install -y mdbook
           mdbook build
           mkdir _site
           cp -r book/* _site/
