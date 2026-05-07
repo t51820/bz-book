@@ -10,6 +10,7 @@
   - [Update your map](map-making/introduction/update-your-map.md)
   - [Rigging: tags & attributes](map-making/introduction/tags-and-attributes.md)
   - [List of lighting presets](map-making/introduction/list-of-lighting-presets.md)
+  - [List of sound effects](map-making/introduction/list-of-sound-effects.md)
   - [List of default props](map-making/introduction/list-of-default-props.md)
   - [Troubleshooting MapKit](map-making/introduction/mapkit-troubleshooting.md)
   - [Scripting](map-making/introduction/scripting.md)
@@ -29,5 +30,9 @@
   - [Loadout scene](map-making/rigging/loadout-scene.md)
   - [Teams](map-making/rigging/teams.md)
   - [Custom props](map-making/rigging/custom-props.md)
+- [Admin Guide](map-making/admin/README.md)
+  - [Using commands](map-making/admin/using-commands.md)
+  - [spawnprop command](map-making/admin/spawnprop.md)
+  - [Custom map ids](map-making/admin/custom-map-ids.md)
 - [Tag reference](map-making/tag-reference/README.md)
   {{#include map-making/tag-reference/GENERATED.md}}
