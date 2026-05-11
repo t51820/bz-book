@@ -14,6 +14,6 @@ Some simple commands:
 | `bring`      | Bring a player                                  | `bring s_snaker` `bring *`                           |
 | `to`         | Go to a player                                  | `to s_snaker`                                        |
 | `givetool`   | Give somebody a tool                            | `givetool * FusionCannon MinChargeTime=0 Cooldown=0` |
-| `la`         | List attributes                                 | `List all the attributes on a prop`                  |
+| `la`         | List attributes of a prop                       | `la Bomb`                                            |
 
 To see a full list of commands, type the `help` command

@@ -1,7 +1,7 @@
 # List of sound effects
 
 You can use these sound effects on props. 
-For example, changing the "ExplosionSound" attribute on a bmob to "Boost" will use the booster sound effect.
+For example, changing the "ExplosionSound" attribute on a Bomb to "Boost" will use the booster sound effect instead of the default explosion sound.
 
 List of sound effects:
 - AirBoost
