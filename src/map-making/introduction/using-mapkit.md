@@ -56,7 +56,7 @@ Skipping this step will prevent Blast Zone from being able to import your map.
 
 ## Before Importing 
 
-Before you can import your map, make sure that you meet all the [prerequisites](chapter1/#prerequisites) or else you won't have the "Load map from asset id" button.
+Before you can import your map, make sure that you meet all the [prerequisites](../introduction#prerequisites) or else you won't have the "Load map from asset id" button.
 
 ## Import Your Map
 
