@@ -4,4 +4,4 @@ A foilage effect.
 
 ## Attributes
 
-<no attributes>
+no attributes

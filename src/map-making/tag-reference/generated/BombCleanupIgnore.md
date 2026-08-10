@@ -4,4 +4,4 @@ Ignore on bomb cleanup
 
 ## Attributes
 
-<no attributes>
+no attributes

@@ -4,4 +4,4 @@ This part will parry FlingObjects.
 
 ## Attributes
 
-<no attributes>
+no attributes

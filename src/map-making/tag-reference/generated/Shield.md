@@ -4,4 +4,4 @@ Shield tool.
 
 ## Attributes
 
-<no attributes>
+no attributes

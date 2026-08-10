@@ -4,4 +4,4 @@ A plasma ball effect.
 
 ## Attributes
 
-<no attributes>
+no attributes

@@ -18,7 +18,7 @@ function GenerateMarkdown(tag: string, data: TagReference.Tag): string
         markdown ..= `- \`{attr}\` - \`{attrData.Type}\` {attrData.Description} ({if attrData.CanBeEdited then "Editable" else "Not editable"})\n`
     end
     if numAttributes == 0 then
-        markdown ..= `<no attributes>`
+        markdown ..= `no attributes`
     end
     return markdown
 end

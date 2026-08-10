@@ -4,4 +4,4 @@ A sticky object that holds onto props.
 
 ## Attributes
 
-<no attributes>
+no attributes

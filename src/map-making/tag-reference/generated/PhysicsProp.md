@@ -4,4 +4,4 @@ Removes physics ownership from part.
 
 ## Attributes
 
-<no attributes>
+no attributes

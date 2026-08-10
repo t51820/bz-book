@@ -4,4 +4,4 @@ Adds wick particles.
 
 ## Attributes
 
-<no attributes>
+no attributes

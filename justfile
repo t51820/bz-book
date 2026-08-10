@@ -1,5 +1,3 @@
-# https://just.systems
-
 default: serve
 
 serve:

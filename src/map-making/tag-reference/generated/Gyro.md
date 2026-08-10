@@ -4,4 +4,4 @@ Adds a constraint that prevents tilting.
 
 ## Attributes
 
-<no attributes>
+no attributes

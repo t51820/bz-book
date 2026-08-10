@@ -4,4 +4,4 @@ A tag that indicates there's an incorrectly defined attribute on a certain tagge
 
 ## Attributes
 
-<no attributes>
+no attributes
