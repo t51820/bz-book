@@ -7,4 +7,5 @@ serve:
     mdbook serve
 
 build:
+    lune run codegen/gen_markdown.luau
     mdbook build
