@@ -17,6 +17,7 @@ jobs:
           cp -r book/* _site/
       - uses: actions/git-pages@v2
         with:
-          site: https://t51820.codeberg.page/bz-book/
+          site: https://bz.mashend.com
+          server: codeberg.page
           token: ${{ forge.token }}
           source: _site/
