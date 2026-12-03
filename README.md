@@ -14,8 +14,8 @@ You can find other installation methods [here](https://rust-lang.github.io/mdBoo
 
 ## Helping
 
-This website is automatically built with GitHub actions and hosted on GitHub Pages, but a mirror is available on [codeberg](https://codeberg.org/t51820/bz-book).
-You may open an issue for changes either here or on Codeberg.
+You may open an issue for changes. 
+Feel free to make pull requests too.
 Thanks for contributing!
 
 ## Attribution
